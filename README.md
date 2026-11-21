@@ -390,7 +390,7 @@ Maintaining the shadow LOB prevents reactive agents from observing exchange stat
 # Related Projects
 
 * **[Base LOB Engine](https://github.com/pankajj6/base_lob_engine)**: Reusable C++ limit order book and matching engine used by TALON.
-* **[PCAP Feed Decoder](https://github.com/pankajj6/pcap_feed_decoder)**: Deterministic NASDAQ TotalView-ITCH 5.0 PCAP decoder and Level-3 LOB reconstruction pipeline (~5.8–6.0M msgs/sec).
+* **[PCAP Feed Decoder](https://github.com/pankajj6/pcap_feed_decoder)**: Deterministic NASDAQ TotalView-ITCH 5.0 PCAP decoder and Level-3 LOB reconstruction pipeline (~5.8–6.0M packets/sec).
 
 ---
 
